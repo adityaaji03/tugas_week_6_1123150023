@@ -6,20 +6,26 @@ class SplashScreen1 extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: Column(
-        // TODO: isi widget di sini
-        children: [
-          SizedBox(height: 50),
-          Container(
-            width: 250,
-            height: 250,
-            decoration: BoxDecoration(
-              shape: BoxShape.circle,
-              color: Colors.amber,
+      body: Center(
+        // 👉 wrap Column dengan Center agar posisinya di tengah
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment
+              .center, // 👉 isi Column-nya rata tengah vertikal
+          children: [
+            Container(
+              width: 250,
+              height: 250,
+              decoration: const BoxDecoration(
+                shape: BoxShape.circle,
+                color: Colors.amber,
+              ),
             ),
-          ),
-          //tambahkan disini untuk widget widget lainnya nanti
-        ],
+            const SizedBox(
+              height: 20,
+            ), // beri jarak agar nanti mudah ditambah widget lain
+            // Tambahkan widget-widget lain (Text, Row dots, Button, dsb.) di bawah sini
+          ],
+        ),
       ),
     );
   }
