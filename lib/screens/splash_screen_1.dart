@@ -30,7 +30,47 @@ class SplashScreen1 extends StatelessWidget {
             Text(
               "Welcome",
               style: TextStyle(fontSize: 16.0, fontWeight: FontWeight.normal),
-            )
+            ),
+            Text(
+              "Jangan lupa bawa dompetmu \n ketika belanja",
+              textAlign: TextAlign.center,
+              style: TextStyle(
+                fontSize: 16.0,
+                color: Colors.green,
+                fontWeight: FontWeight.bold,
+              ),
+            ),
+              Row(
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: [
+                Container(
+                  height: 10,
+                  width: 10,
+                  decoration: const BoxDecoration(
+                    shape: BoxShape.circle,
+                    color: Color.fromARGB(255, 53, 123, 199),
+                  ),
+                ),
+                const SizedBox(width: 8),
+                Container(
+                  height: 10,
+                  width: 10,
+                  decoration: const BoxDecoration(
+                    shape: BoxShape.circle,
+                    color: Color.fromARGB(255, 184, 216, 227),
+                  ),
+                ),
+                const SizedBox(width: 8),
+                Container(
+                  height: 10,
+                  width: 10,
+                  decoration: const BoxDecoration(
+                    shape: BoxShape.circle,
+                    color: Color.fromARGB(255, 184, 216, 227),
+                  ),
+                ),
+              ],
+            ),
           ],
         ),
       ),
