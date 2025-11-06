@@ -7,10 +7,10 @@ class SplashScreen1 extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       body: Center(
-        // 👉 wrap Column dengan Center agar posisinya di tengah
+        
         child: Column(
           mainAxisAlignment: MainAxisAlignment
-              .center, // 👉 isi Column-nya rata tengah vertikal
+              .center, 
           children: [
             Container(
               width: 250,
@@ -18,12 +18,19 @@ class SplashScreen1 extends StatelessWidget {
               decoration: const BoxDecoration(
                 shape: BoxShape.circle,
                 color: Colors.amber,
+                image: DecorationImage(
+                  image: AssetImage("assets/images/download.jpeg"),
+                  fit: BoxFit.cover,
+                ),  
               ),
             ),
             const SizedBox(
               height: 20,
-            ), // beri jarak agar nanti mudah ditambah widget lain
-            // Tambahkan widget-widget lain (Text, Row dots, Button, dsb.) di bawah sini
+            ),
+            Text(
+              "Welcome",
+              style: TextStyle(fontSize: 16.0, fontWeight: FontWeight.normal),
+            )
           ],
         ),
       ),
