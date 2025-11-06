@@ -40,7 +40,7 @@ class SplashScreen1 extends StatelessWidget {
                 fontWeight: FontWeight.bold,
               ),
             ),
-              Row(
+            Row(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 Container(
@@ -71,7 +71,24 @@ class SplashScreen1 extends StatelessWidget {
                 ),
               ],
             ),
+            Container(
+              margin: const EdgeInsets.only(top: 30),
+              child: ElevatedButton(
+                onPressed: () {
+                  //Todo call next Pages
+                },
+                style: ElevatedButton.styleFrom(
+                  backgroundColor: Color(0xFF4CAF50),
+                ),
+                child: Text(
+                  "Continue",
+                  style: TextStyle(fontSize: 14, color: Colors.white),
+                ),
+              ),
+            ),
+
           ],
+          
         ),
       ),
     );
