@@ -7,10 +7,8 @@ class SplashScreen1 extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       body: Center(
-        
         child: Column(
-          mainAxisAlignment: MainAxisAlignment
-              .center, 
+          mainAxisAlignment: MainAxisAlignment.center,
           children: [
             Container(
               width: 250,
@@ -21,12 +19,10 @@ class SplashScreen1 extends StatelessWidget {
                 image: DecorationImage(
                   image: AssetImage("assets/images/download.jpeg"),
                   fit: BoxFit.cover,
-                ),  
+                ),
               ),
             ),
-            const SizedBox(
-              height: 20,
-            ),
+            const SizedBox(height: 20),
             Text(
               "Welcome",
               style: TextStyle(fontSize: 16.0, fontWeight: FontWeight.normal),
@@ -72,23 +68,26 @@ class SplashScreen1 extends StatelessWidget {
               ],
             ),
             Container(
-              margin: const EdgeInsets.only(top: 30),
-              child: ElevatedButton(
-                onPressed: () {
-                  //Todo call next Pages
-                },
-                style: ElevatedButton.styleFrom(
-                  backgroundColor: Color(0xFF4CAF50),
-                ),
-                child: Text(
-                  "Continue",
-                  style: TextStyle(fontSize: 14, color: Colors.white),
+              margin: const EdgeInsets.only(top: 30, right: 30, left: 30),
+
+              child: SizedBox(
+                height: 40,
+                width: double.infinity,
+                child: ElevatedButton(
+                  onPressed: () {
+                    //Todo call next Pages
+                  },
+                  style: ElevatedButton.styleFrom(
+                    backgroundColor: Color(0xFF4CAF50),
+                  ),
+                  child: Text(
+                    "Continue",
+                    style: TextStyle(fontSize: 14, color: Colors.white),
+                  ),
                 ),
               ),
             ),
-
           ],
-          
         ),
       ),
     );
