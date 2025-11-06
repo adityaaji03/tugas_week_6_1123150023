@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:latihan_splash/screens/login.dart';
 
 class SplashScreen3 extends StatelessWidget {
   const SplashScreen3({super.key});
